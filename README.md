@@ -20,9 +20,15 @@
 
 ## 演示视频
 
-演示视频待补充。
+题库基本操作
 
-<!-- 手工上传演示视频后，将上方占位文字替换为视频链接。发布前确认画面、音轨及元数据不含私人信息。 -->
+https://github.com/user-attachments/assets/d14c3b1d-1f19-4a20-b822-d09ca18518c7
+
+复习完成庆祝动效
+
+https://github.com/user-attachments/assets/848981c9-0260-4613-9cb5-d700c7269619
+
+
 
 ## 运行与配置
 
